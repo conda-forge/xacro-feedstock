@@ -1,5 +1,5 @@
 context:
-  version: "2.1.2"
+  version: "2.2.0"
 
 package:
   name: "xacro"
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/x/xacro/xacro-${{ version }}.tar.gz
-  sha256: c29063edcca5dd433cbcc118d54e367dd0c90a63d6601642f9871e7642119080
+  sha256: 3a8b4e644ac945912c861f2db85c95a9bf4d00e5a4e8555f34e53388d3541a59
 
 build:
   python:
